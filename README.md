@@ -28,7 +28,7 @@ To account for non-linear returns to governance, a Decision Tree Regressor was t
 
 ### Robust Econometric PCR (Principal Component Regression)
 Standard OLS regressions using all 6 WGI metrics simultaneously suffer from severe multicollinearity (Condition Number $> 1,000$). To resolve this:
-* The first principal component ($\text{PC1} \rightarrow \text{inst\_capacity}$) was extracted, capturing 84.6% of total institutional variance.
+* The first principal component (PC1 → institutional capacity) was extracted, capturing 84.6% of total institutional variance.
 * An OLS model with political regime controls and HC3 heteroskedasticity-robust standard errors confirms that general institutional capacity has a massive positive association with income ($\beta = +0.371, p < 0.001$), while specific political regime types hold minimal independent explanatory power once governance quality is controlled.
 
 <div align="center">
